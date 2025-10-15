@@ -1,0 +1,10 @@
+*{
+    background-image: "https://t4.ftcdn.net/jpg/04/17/38/15/360_F_417381598_pz4qd1toSYl66basmTvZ3QbNtOab6J7l.jpg";
+}
+.ticket{
+  border: 1px solid rgb(90, 14, 14); 
+  border-radius: 14px;
+}
+.ticket:hover{
+  box-shadow: 0 0 10px 5px rgba(255, 0, 0, 0.5);
+}
